@@ -1,0 +1,23 @@
+# ScamSquad Academy
+
+> A free cybersecurity game that teaches kids aged 6 to 18 to spot online scams, and what to do if something goes wrong. No sign-up, no login, no ads, and nothing personal is collected. Made by Arvin Challa, a high school student in Texas.
+
+ScamSquad Academy runs in any web browser at https://scamsquad.app. Kids pick an age group (6 to 9, 10 to 13, or 14 to 18), and each group has its own lessons and wording. There are 63 short lessons in 7 worlds: Gaming, Messages and calls, Money and shopping, People and feelings, Securing your account, Real or fake?, and Apps that hook you.
+
+Each lesson shows a common scam, such as a free Robux site, a fake trade, a "you won a prize" text or a fake "account locked" email, on a screen that looks like a real phone or iPad with the red flags circled. Kids then practice by tapping red flags, choosing what they would do, or deciding whether something is real or fake. Wrong answers explain why. Spot Check brings old questions back later. Kids earn badges and a certificate.
+
+Every screen has Help, which tells kids they are not in trouble and to talk to a parent, or another adult they trust. "Check it with me" walks a kid through 6 questions about a real message that seems off; nothing is saved or sent. Progress stays on the player's own device. The only thing the site sends is one anonymous +1 to a device counter.
+
+## Main pages
+
+- [ScamSquad Academy, the game](https://scamsquad.app/): free, no sign-up, ages 6 to 18
+- [For parents and teachers](https://scamsquad.app/#/grown-ups): how it works, what it collects, questions to talk about, where to report
+- [Research: online threats to kids](https://scamsquad.app/research/threat-register): 56 online threats to children and teens, with sources
+
+## Facts
+
+- Price: free. No ads, nothing to buy, no sponsor.
+- Ages: 6 to 18, in three groups.
+- Privacy: no accounts, no email or phone number, no tracking or analytics.
+- Made by: Arvin Challa, a high school student in Texas, built openly with AI help.
+- Code: https://github.com/ArvinChalla/scamsquad-academy

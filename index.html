@@ -1,7 +1,6 @@
 <!doctype html>
 <!--
   ScamSquad Academy, version 2
-  Made by Arvin Challa, built with AI help.
 
   This is the only page. Every screen (home, topics, lessons, quizzes)
   is drawn inside <main id="app"> by the JavaScript in js/main.js.
@@ -25,14 +24,63 @@
        and the contact form. -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://scamsquad.cdr0314.workers.dev; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ScamSquad Academy</title>
-  <meta name="description" content="A free game that teaches kids aged 6 to 18 to spot scams, tricks and online dangers. No sign-up. Nothing personal collected.">
+  <title>ScamSquad Academy: Free Scam Awareness Game for Kids 6 to 18</title>
+  <!-- What search engines show under the title. Written for the parents
+       and teachers who search for it. -->
+  <meta name="description" content="Free cybersecurity game that teaches kids 6 to 18 to spot online scams, from free Robux sites to phishing texts. No sign-up, no ads, nothing personal collected.">
+  <!-- What the game is, in a form search engines and AI tools can read.
+       It is data, not a script, so it does not run and the security policy
+       above does not block it. Keep it true to what the game really does. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://scamsquad.app/#app",
+        "name": "ScamSquad Academy",
+        "url": "https://scamsquad.app/",
+        "description": "A free cybersecurity game that teaches kids aged 6 to 18 to spot online scams and what to do if something goes wrong. No sign-up, no ads, and nothing personal is collected.",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Any web browser on a phone, tablet or computer",
+        "browserRequirements": "Requires JavaScript",
+        "inLanguage": "en-US",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "audience": { "@type": "PeopleAudience", "suggestedMinAge": 6, "suggestedMaxAge": 18 },
+        "image": "https://scamsquad.app/images/share.png",
+        "creator": { "@type": "Person", "name": "Arvin Challa", "description": "High school student in Texas" }
+      },
+      {
+        "@type": "LearningResource",
+        "@id": "https://scamsquad.app/#lessons",
+        "name": "ScamSquad Academy lessons",
+        "url": "https://scamsquad.app/",
+        "learningResourceType": "Educational game",
+        "educationalLevel": ["Elementary school", "Middle school", "High school"],
+        "typicalAgeRange": "6-18",
+        "isAccessibleForFree": true,
+        "inLanguage": "en-US",
+        "teaches": [
+          "Spotting scams in online games, like free Robux sites and fake trades",
+          "Spotting fake messages, texts, emails and calls",
+          "Money and shopping scams",
+          "Online pressure, bullying and threats, and who to tell",
+          "Keeping accounts safe with strong passwords and codes",
+          "Telling real from fake, including AI fakes",
+          "Apps and games designed to keep you hooked"
+        ],
+        "isPartOf": { "@id": "https://scamsquad.app/#app" }
+      }
+    ]
+  }
+  </script>
   <!-- The real web address, and what shows when someone shares a link -->
   <link rel="canonical" href="https://scamsquad.app/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://scamsquad.app/">
   <meta property="og:title" content="ScamSquad Academy: can you spot the trick?">
-  <meta property="og:description" content="A free game that teaches kids aged 6 to 18 to spot scams, tricks and online dangers. No sign-up. Nothing personal collected.">
+  <meta property="og:description" content="Free cybersecurity game that teaches kids 6 to 18 to spot online scams, from free Robux sites to phishing texts. No sign-up, no ads, nothing personal collected.">
   <meta property="og:image" content="https://scamsquad.app/images/share.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -59,7 +107,17 @@
   <script type="module" src="js/main.js"></script>
 </head>
 <body>
-  <noscript><p class="loading">ScamSquad Academy needs JavaScript to run. Ask a parent, or another adult you trust, to turn it on, or try another browser.</p></noscript>
+  <!-- Only shown when JavaScript is off. Search engines and AI tools that
+       do not run JavaScript read this, so it says what the game says. -->
+  <noscript>
+    <p class="loading">ScamSquad Academy needs JavaScript to run. Ask a parent, or another adult you trust, to turn it on, or try another browser.</p>
+    <h1>ScamSquad Academy: a free scam awareness game for kids 6 to 18</h1>
+    <p>ScamSquad Academy is a free cybersecurity game that teaches kids aged 6 to 18 how to spot online scams, and what to do if something goes wrong. It runs in the browser on phones, tablets and computers. There is no sign-up, no login and no ads, and it never asks for an email or phone number. Progress stays on the player's own device.</p>
+    <p>Kids pick their age group: 6 to 9, 10 to 13, or 14 to 18. Each group has its own lessons and words. There are 63 short lessons in 7 worlds: Gaming, Messages and calls, Money and shopping, People and feelings, Securing your account, Real or fake?, and Apps that hook you.</p>
+    <p>Each lesson shows a real kind of scam, like a free Robux site, a fake trade, a "you won a prize" text or an email saying an account is locked, on a screen that looks like a real phone or iPad, with the red flags circled. Then kids practice: tap the red flags, pick what they would do, or decide if something is real or fake. A wrong answer explains why. Spot Check brings old questions back later. Kids earn stars, badges and a certificate.</p>
+    <p>Every screen has Help, which tells kids they are not in trouble and to talk to a parent, or another adult they trust. "Check it with me" walks a kid through 6 quick questions about a real message that seems off, and nothing they tap is saved or sent. There is a page for parents and teachers with questions to talk about and where to report.</p>
+    <p>Made by Arvin Challa, a high school student in Texas.</p>
+  </noscript>
   <header class="topbar">
     <a class="logo" href="#/" aria-label="ScamSquad Academy home">
       <img class="logo-img" src="images/logo-shield.png" alt="" width="62" height="44">
